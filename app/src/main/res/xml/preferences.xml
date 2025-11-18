@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        android:title="@string/timer_settings">
+
+        <EditTextPreference
+            android:defaultValue="25"
+            android:inputType="number"
+            android:key="work_duration"
+            android:selectAllOnFocus="true"
+            android:singleLine="true"
+            android:title="@string/work_duration"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            android:defaultValue="5"
+            android:inputType="number"
+            android:key="break_duration"
+            android:selectAllOnFocus="true"
+            android:singleLine="true"
+            android:title="@string/break_duration"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>
