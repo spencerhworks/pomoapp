@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.PomoTimer" parent="Theme.MaterialComponents.DayLight.DarkActionBar">
+    <style name="Theme.PomoTimer" parent="Theme.MaterialComponents.Light.DarkActionBar">
         <item name="colorPrimary">@color/purple_500</item>
         <item name="colorPrimaryVariant">@color/purple_700</item>
         <item name="colorOnPrimary">@color/white</item>
@@ -10,7 +10,7 @@
         <item name="android:statusBarColor">@color/purple_700</item>
     </style>
 
-    <style name="Theme.PomoTimer.AlarmActivity" parent="Theme.MaterialComponents.DayLight.NoActionBar">
+    <style name="Theme.PomoTimer.AlarmActivity" parent="Theme.MaterialComponents.Light.NoActionBar">
         <item name="android:windowShowWallpaper">true</item>
         <item name="android:windowBackground">@android:color/transparent</item>
     </style>
